@@ -1,0 +1,159 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.data
+Observations:  20
+Variables:     16
+
+Variables (in creation order):
+
+  #  Variable         Type    Len  Format  Label
+---  ---------------  ----  -----  ------  ---------------
+  1  Name             Char     44          Name
+  2  Platform         Char      4          Platform
+  3  Genre            Char     12          Genre
+  4  Publisher        Char     38          Publisher
+  5  Developer        Char     38          Developer
+  6  Rating           Char      4          Rating
+  7  User_Score       Char      4          User_Score
+  8  Year_of_Release   Num      8          Year_of_Release
+  9  NA_Sales          Num      8          NA_Sales
+ 10  EU_Sales          Num      8          EU_Sales
+ 11  JP_Sales          Num      8          JP_Sales
+ 12  Other_Sales       Num      8          Other_Sales
+ 13  Global_Sales      Num      8          Global_Sales
+ 14  Critic_Score      Num      8          Critic_Score
+ 15  Critic_Count      Num      8          Critic_Count
+ 16  User_Count        Num      8          User_Count
+
+-------------------------------------------------------------------------------
+
+
+  Obs               NAME  PLATFORM  GENRE  PUBLISHER  DEVELOPER  RATING  USER_SCORE  YEAR_OF_RELEASE  NA_SALES  EU_SALES  JP_SALES  OTHER_SALES  GLOBAL_SALES  CRITIC_SCORE  CRITIC_COUNT  USER_COUNT
+-----  -----------------  --------  -----  ---------  ---------  ------  ----------  ---------------  --------  --------  --------  -----------  ------------  ------------  ------------  ----------
+    1  WiiSports          Wii                         Nintendo   E       8                      2006     41.36     28.96      3.77         8.45         82.53            76            51         322
+    2  MarioBros          NES                         .          .       .                      1985     29.08      3.58      6.81         0.77         40.24             .             .           .
+    3  MarioKartWii       Wii                         Nintendo   E       8.3                    2008     15.68     12.76      3.79         3.29         35.52            82            73         709
+    4  NintendoWiiSports  Wii                         Nintendo   E       8                      2009     15.61     10.93      3.28         2.95         32.77            80            73         192
+    5  NewSuperMarioBros  DS                          Nintendo   E       8.5                    2006     11.28      9.14       6.5         2.88          29.8            89            65         431
+    6  WiiFit             Wii                         Nintendo   E       7.7                    2007      8.94      8.03       3.6         2.15         22.72            76            51         146
+    7  WiiFitPlus         Wii                         Nintendo   E       7.6                    2009      9.09      8.59      2.53         1.79            22            81            55         153
+    8  LuigisMansion      GC                          Nintendo   E       7.1                    2001      5.63      2.89      1.27         0.73         10.52            78            63         233
+    9  PicrossDS          DS                          Nintendo   E       8.4                    2007      0.47      0.53       1.7         0.06          2.76            81            48         104
+   10  GhostTrick         DS                          Capcom     T       8.9                    2010      0.18      0.18      0.65         0.04          1.05            80            21         118
+
+... 10 more observations (showing 10 of 20)
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+User_Score    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+5.6                   1      5.26            1         5.26
+7                     1      5.26            2        10.53
+7.1                   1      5.26            3        15.79
+7.4                   1      5.26            4        21.05
+7.6                   1      5.26            5        26.32
+7.7                   3     15.79            8        42.11
+8                     3     15.79           11        57.89
+8.3                   1      5.26           12        63.16
+8.4                   1      5.26           13        68.42
+8.5                   2     10.53           15        78.95
+8.7                   2     10.53           17        89.47
+8.9                   1      5.26           18        94.74
+tbd                   1      5.26           19       100.00
+
+                                    Cumulative    Cumulative
+Rating    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+E                10     52.63           10        52.63
+E10               1      5.26           11        57.89
+M                 6     31.58           17        89.47
+T                 2     10.53           19       100.00
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.data2
+Observations:  20
+Variables:     16
+
+Variables (in creation order):
+
+  #  Variable         Type    Len  Format  Label
+---  ---------------  ----  -----  ------  ---------------
+  1  Name             Char     44          Name
+  2  Platform         Char      4          Platform
+  3  Genre            Char     12          Genre
+  4  Publisher        Char     38          Publisher
+  5  Developer        Char     38          Developer
+  6  Rating           Char      4          Rating
+  7  Year_of_Release   Num      8          Year_of_Release
+  8  NA_Sales          Num      8          NA_Sales
+  9  EU_Sales          Num      8          EU_Sales
+ 10  JP_Sales          Num      8          JP_Sales
+ 11  Other_Sales       Num      8          Other_Sales
+ 12  Global_Sales      Num      8          Global_Sales
+ 13  Critic_Score      Num      8          Critic_Score
+ 14  Critic_Count      Num      8          Critic_Count
+ 15  User_Count        Num      8          User_Count
+ 16  User_Score        Num      8          User_Score
+
+-------------------------------------------------------------------------------
+
+
+  Obs               NAME  PLATFORM  GENRE  PUBLISHER  DEVELOPER  RATING  YEAR_OF_RELEASE  NA_SALES  EU_SALES  JP_SALES  OTHER_SALES  GLOBAL_SALES  CRITIC_SCORE  CRITIC_COUNT  USER_COUNT  USER_SCORE
+-----  -----------------  --------  -----  ---------  ---------  ------  ---------------  --------  --------  --------  -----------  ------------  ------------  ------------  ----------  ----------
+    1  WiiSports          Wii                         Nintendo   E                  2006     41.36     28.96      3.77         8.45         82.53            76            51         322           8
+    2  MarioBros          NES                         .          .                  1985     29.08      3.58      6.81         0.77         40.24             .             .           .           .
+    3  MarioKartWii       Wii                         Nintendo   E                  2008     15.68     12.76      3.79         3.29         35.52            82            73         709         8.3
+    4  NintendoWiiSports  Wii                         Nintendo   E                  2009     15.61     10.93      3.28         2.95         32.77            80            73         192           8
+    5  NewSuperMarioBros  DS                          Nintendo   E                  2006     11.28      9.14       6.5         2.88          29.8            89            65         431         8.5
+    6  WiiFit             Wii                         Nintendo   E                  2007      8.94      8.03       3.6         2.15         22.72            76            51         146         7.7
+    7  WiiFitPlus         Wii                         Nintendo   E                  2009      9.09      8.59      2.53         1.79            22            81            55         153         7.6
+    8  LuigisMansion      GC                          Nintendo   E                  2001      5.63      2.89      1.27         0.73         10.52            78            63         233         7.1
+    9  PicrossDS          DS                          Nintendo   E                  2007      0.47      0.53       1.7         0.06          2.76            81            48         104         8.4
+   10  GhostTrick         DS                          Capcom     T                  2010      0.18      0.18      0.65         0.04          1.05            80            21         118         8.9
+
+... 10 more observations (showing 10 of 20)
+
+                                                  The MEANS Procedure
+
+ Variable            N           Mean     Std Dev     Minimum     Maximum
+ ------------------------------------------------------------------------
+ NA_Sales           20           9.35       10.12        0.18       41.36
+ EU_Sales           20           5.83        6.57        0.18       28.96
+ JP_Sales           20           1.96        2.10        0.04        6.81
+ Other_Sales        20           1.59        1.89        0.04        8.45
+ Global_Sales       20          18.73       18.92        1.05       82.53
+ Critic_Score       18          83.89        7.28       74.00       97.00
+ Critic_Count       18          60.39       15.62       21.00       87.00
+ User_Score         18           7.88        0.79        5.60        8.90
+ User_Count         19        1433.42     1569.82        0.00     4255.00
+ ------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+Platform    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+3DS                 1      5.00            1         5.00
+DS                  3     15.00            4        20.00
+GC                  1      5.00            5        25.00
+NES                 1      5.00            6        30.00
+PS3                 4     20.00           10        50.00
+Wii                 5     25.00           15        75.00
+X360                5     25.00           20       100.00
+
+                                   Cumulative    Cumulative
+Genre    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+
+                                    Cumulative    Cumulative
+Rating    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+E                10     52.63           10        52.63
+E10               1      5.26           11        57.89
+M                 6     31.58           17        89.47
+T                 2     10.53           19       100.00

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_video_game_sales",
+  "source_file": "Video Game Analytics/SAS Data Cleaning",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Video game sales/ratings data cleaning from Kaggle. Rewrote Windows libname/PROC IMPORT to inline DATALINES with 20-row representative sample. Exercises DATA step cleaning (handling 'tbd' user scores, type conversion with INPUT/RENAME), PROC CONTENTS, PRINT, FREQ (User_Score, Rating, Platform, Genre), and PROC MEANS on sales/rating variables."
+}

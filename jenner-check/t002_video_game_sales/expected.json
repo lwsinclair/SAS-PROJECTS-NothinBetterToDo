@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-11T21:32:04.379736+00:00",
+  "_captured_run_id": "r_019eb898ef1273409bf5190c77345705",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Processing inline DATALINES (20 lines)",
+    "Wrote work.data (20 rows, 16 columns)",
+    "PROC CONTENTS completed: 20 observations, 16 variables",
+    "Wrote work.data2",
+    "PROC MEANS statement used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

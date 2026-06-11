@@ -1,0 +1,43 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote work.data (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.data
+
+NOTE: PROC CONTENTS completed: 20 observations, 16 variables
+NOTE: PROC PRINT data=work.data
+
+NOTE: PROC PRINT completed: 10 observations printed, 16 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_user_score.spec.json
+NOTE: ODS plot written: freq_rating.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA work.data2
+
+
+NOTE: Read 20 rows from work.data.
+NOTE: Wrote work.data2 (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.data2
+
+NOTE: PROC CONTENTS completed: 20 observations, 16 variables
+NOTE: PROC PRINT data=work.data2
+
+NOTE: PROC PRINT completed: 10 observations printed, 16 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_platform.spec.json
+NOTE: ODS plot written: freq_rating.spec.json
+NOTE: PROC FREQ statement used.

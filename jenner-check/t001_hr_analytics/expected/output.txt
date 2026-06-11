@@ -1,0 +1,133 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.data
+Observations:  30
+Variables:     10
+
+Variables (in creation order):
+
+  #  Variable               Type    Len  Format  Label
+---  ---------------------  ----  -----  ------  ---------------------
+  1  satisfaction_level      Num      8          satisfaction_level
+  2  last_evaluation         Num      8          last_evaluation
+  3  number_project          Num      8          number_project
+  4  average_montly_hours    Num      8          average_montly_hours
+  5  time_spend_company      Num      8          time_spend_company
+  6  Work_accident           Num      8          Work_accident
+  7  left                    Num      8          left
+  8  promotion_last_5years   Num      8          promotion_last_5years
+  9  sales                  Char    200          sales
+ 10  salary                 Char    200          salary
+
+-------------------------------------------------------------------------------
+
+
+  Obs  SATISFACTION_LEVEL  LAST_EVALUATION  NUMBER_PROJECT  AVERAGE_MONTLY_HOURS  TIME_SPEND_COMPANY  WORK_ACCIDENT  LEFT  PROMOTION_LAST_5YEARS  SALES  SALARY
+-----  ------------------  ---------------  --------------  --------------------  ------------------  -------------  ----  ---------------------  -----  ------
+    1                0.38             0.53               2                   157                   3              0     1                      0  sales  low
+    2                 0.8             0.86               5                   262                   6              0     1                      0  sales  medium
+    3                0.11             0.88               7                   272                   4              0     1                      0  sales  medium
+    4                0.72             0.87               5                   223                   5              0     1                      0  sales  low
+    5                0.37             0.52               2                   159                   3              0     1                      0  sales  low
+    6                0.41              0.5               2                   153                   3              0     1                      0  sales  low
+    7                 0.1             0.77               6                   247                   4              0     1                      0  sales  low
+    8                0.92             0.85               5                   259                   5              0     1                      0  sales  low
+    9                0.89                1               5                   224                   5              0     1                      0  sales  low
+   10                0.42             0.53               2                   142                   3              0     1                      0  sales  low
+
+... 20 more observations (showing 10 of 30)
+
+---------------------------------------------- left_company=1 salary=low -----------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                     N           Mean     Std Dev     Minimum     Maximum
+ ---------------------------------------------------------------------------------
+ satisfaction_level          28           0.48        0.25        0.09        0.92
+ last_evaluation             28           0.68        0.19        0.46        1.00
+ number_project              28           3.32        1.63        2.00        6.00
+ average_monthly_hours       28         193.18       59.05      128.00      305.00
+ time_spend_company          28           3.75        0.97        3.00        6.00
+ nsalary                     28           1.00        0.00        1.00        1.00
+ ---------------------------------------------------------------------------------
+
+
+--------------------------------------------- left_company=1 salary=medium ---------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                     N           Mean     Std Dev     Minimum     Maximum
+ ---------------------------------------------------------------------------------
+ satisfaction_level           2           0.46        0.49        0.11        0.80
+ last_evaluation              2           0.87        0.01        0.86        0.88
+ number_project               2           6.00        1.41        5.00        7.00
+ average_monthly_hours        2         267.00        7.07      262.00      272.00
+ time_spend_company           2           5.00        1.41        4.00        6.00
+ nsalary                      2           2.00        0.00        2.00        2.00
+ ---------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Controlling for left_company=1
+
+Table of dept by salary
+
+dept       |       low |    medium |      Total
+-----------+-----------+-----------+-----------
+-----------+-----------+-----------+-----------
+-----------+-----------+-----------+-----------
+Total      |        28 |         2 |         30
+
+                                     
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+              Response Profile              
+  Probability modeled is left_company='1'   
+
+Ordered Value  left_company  Total Frequency
+-------------  ------------  ---------------
+            1  0                           0
+            2  1                          30
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                       
+-------------------------------------------------------------------------------------------------------
+WARNING: There is a complete separation of data points. The maximum likelihood estimate does not exist.
+
+The LOGISTIC Procedure
+Response Variable: left_company
+
+Criterion     Value
+---------  --------
+AIC          53.589
+-2 Log L     41.589
+SC           61.996
+
+                             Analysis of Maximum Likelihood Estimates                              
+
+Parameter              Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq  Standardized Estimate
+---------------------  --------  --------------  ---------------  ----------  ---------------------
+Intercept                0.0000               .                .      1.0000                      .
+satisfaction_level       0.0000               .                .      1.0000                 0.0000
+last_evaluation          0.0000               .                .      1.0000                 0.0000
+average_monthly_hours    0.0000               .                .      1.0000                 0.0000
+time_spend_company       0.0000               .                .      1.0000                 0.0000
+nsalary                  0.0000               .                .      1.0000                 0.0000
+
+                           Odds Ratio Estimates                            
+
+Effect                 Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+---------------------  --------------  -----------------  -----------------
+satisfaction_level              1.000                  .                  .
+last_evaluation                 1.000                  .                  .
+average_monthly_hours           1.000                  .                  .
+time_spend_company              1.000                  .                  .
+nsalary                         1.000                  .                  .
+

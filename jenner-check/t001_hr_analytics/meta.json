@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hr_analytics",
+  "source_file": "Human_Resources_Analytics/HR Analytics syntax.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "HR employee attrition logit analysis from Kaggle dataset. Rewrote Windows libname/PROC IMPORT to inline DATALINES with 30-row sample from HR.csv. Exercises DATA step with column renaming, PROC CONTENTS, PRINT, FORMAT (value formats), SORT (by group), MEANS (by group), FREQ (3-way table), and PROC LOGISTIC with RSQ/STB options."
+}
